@@ -1,0 +1,10 @@
+.git
+.github
+node_modules
+.vercel
+wrangler.jsonc
+.assetsignore
+composer.json
+genezio.yaml
+gulpfile.mjs
+package*.json
