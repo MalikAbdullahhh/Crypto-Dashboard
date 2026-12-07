@@ -8,3 +8,8 @@ composer.json
 genezio.yaml
 gulpfile.mjs
 package*.json
+.wrangler
+.DS_Store
+.gitignore
+*.md
+vercel.json

@@ -1,0 +1,25 @@
+# Crypto Dashboard Template (Bootstrap 5 admin dashboard)
+
+> Free, responsive crypto/finance admin dashboard template built with Bootstrap 5, HTML, CSS, JavaScript and Chart.js, based on Creative Tim's MIT-licensed Material Dashboard 3; deployed by Abdullah Malik at Fluxwright.
+
+Crypto Dashboard is a static front-end template (no back end, sample data only; it does not show live crypto prices). Pages: dashboard with stat cards and Chart.js charts, tables, billing, profile, notifications, sign-in, sign-up, RTL and virtual-reality layouts. Stack: Bootstrap 5, SCSS, vanilla JS, Chart.js, Material Symbols. Hosted on Cloudflare Workers. Licence: MIT (Material Dashboard 3 by Creative Tim).
+
+## Pages
+
+- [Crypto Dashboard template – overview and FAQ](https://crypto-dashboard.fluxwright.co/): what the template is, pages included, FAQ
+- [Crypto Dashboard Demo: Bootstrap 5 Charts & Stats](https://crypto-dashboard.fluxwright.co/pages/dashboard): Live demo of the Crypto Dashboard template main page: Bootstrap 5 stat cards, Chart.js bar and line charts, projects table and orders timeline in HTML/CSS/JS.
+- [Bootstrap 5 Tables Page | Crypto Dashboard Template](https://crypto-dashboard.fluxwright.co/pages/tables): Tables page of the Crypto Dashboard template: responsive Bootstrap 5 author and project tables with badges, avatars and progress bars. Free HTML/CSS/JS.
+- [Billing Page UI (Bootstrap 5) | Crypto Dashboard](https://crypto-dashboard.fluxwright.co/pages/billing): Billing page of the Crypto Dashboard template: payment cards, invoices and transactions built with Bootstrap 5, HTML, CSS and JavaScript. Free source.
+- [User Profile Page (Bootstrap 5) | Crypto Dashboard](https://crypto-dashboard.fluxwright.co/pages/profile): Profile page of the Crypto Dashboard admin template: user header, settings toggles, conversations and project cards in Bootstrap 5, HTML and CSS. Free source.
+- [Alerts & Notifications UI | Crypto Dashboard Template](https://crypto-dashboard.fluxwright.co/pages/notifications): Notifications page of the Crypto Dashboard template: Bootstrap 5 alerts and toast notifications in every colour, ready to copy. Free HTML, CSS and JS source.
+- [Sign In Page (Bootstrap 5) | Crypto Dashboard Template](https://crypto-dashboard.fluxwright.co/pages/sign-in): Sign-in page of the Crypto Dashboard admin template: a clean Bootstrap 5 login form with social buttons, built in HTML, CSS and JS. Free source code.
+
+## Source
+
+- [Source code on GitHub](https://github.com/MalikAbdullahhh/Crypto-Dashboard)
+
+## About
+
+- Built by [Abdullah Malik](https://abdullahmalik.work), full-stack + AI developer and product designer ([GitHub](https://github.com/MalikAbdullahhh), [LinkedIn](https://www.linkedin.com/in/abdullahmalik7/))
+- Published by [Fluxwright](https://www.fluxwright.co), a digital studio for AI agents, automation, websites, web apps and mobile apps
+- Based on [Material Dashboard 3 by Creative Tim](https://www.creative-tim.com/product/material-dashboard) (MIT licence)
